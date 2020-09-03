@@ -4,8 +4,11 @@ Descent produces vast, procedurally-generated caves, themed around different bio
 
 ## Configuration
 Caves are configured through YAML. See the following sub-pages for details:
-- [Overall Structure of the Configuration](Config_Structure.md)
+- [Cave Layout](Cave_Layout.md)
 - [Structures](Structures.md)
 - [Pollution and Mob Spawning](Pollution_and_Mob_Spawning.md) 
-- [Cave Layout](Cave_Layout.md)
+- [Overall Structure of the Configuration](Config_Structure.md)
+
+
+
 
